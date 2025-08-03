@@ -1,0 +1,6 @@
+[submodule "Backend-OnlineExamProgram"]
+	path = Backend-OnlineExamProgram
+	url = https://github.com/PhanKhoa79/Backend-OnlineExamProgram.git
+[submodule "OnlineExamProgram"]
+	path = OnlineExamProgram
+	url = https://github.com/PhanKhoa79/OnlineExamProgram.git
